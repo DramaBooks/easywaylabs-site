@@ -8,6 +8,7 @@ export default function EasyWayAppLanding() {
             <div className="text-sm text-slate-600">Desktop software, inclusivo sul serio. — easyway è un progetto di easywaylabs</div>
           </div>
           <nav className="hidden md:flex gap-6 text-sm font-medium">
+            <a href="/en" className="hover:text-black">EN</a>
             <a href="#progetto" className="hover:text-black">Progetto</a>
             <a href="#servizi" className="hover:text-black">Servizi</a>
             <a href="#perche" className="hover:text-black">Perché easyway</a>
